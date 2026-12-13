@@ -28,7 +28,7 @@
         <ant.version>1.10.18</ant.version>
         <antcore.version>3.7.1100</antcore.version>
         <jdt.version>3.48.0</jdt.version>
-        <jdt.ui.version>3.39.0</jdt.ui.version>
+        <jdt.ui.version>3.40.0</jdt.ui.version>
         <swt.version>3.136.0</swt.version>
     </properties>
 
